@@ -1,6 +1,7 @@
 *{
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
+
 }
 html {
     scroll-behavior: smooth;
@@ -92,6 +93,8 @@ div#about-container{
     margin-left: 10px;
 
     box-sizing: border-box; /* Mai dimenticare questo! */
+
+    text-align: justify;
 }
 
 
@@ -238,6 +241,7 @@ b{
     flex-wrap: wrap;
     gap: 10px;
     margin-bottom: 20px;
+    justify-content: center;
 }
 
 .tech-tags li {
@@ -248,6 +252,10 @@ b{
     font-size: 0.8rem;
     font-weight: bold;
     border: 1px solid rgba(138, 43, 226, 0.5);
+}
+
+p.desc{
+    text-align: center;
 }
 
 /* FOOTER E BOTTONE GITHUB */
